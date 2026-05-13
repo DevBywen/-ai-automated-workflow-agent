@@ -1,0 +1,6 @@
+Appium-Python-Client
+requests
+pytest
+allure-pytest
+PyYAML
+parameterized

@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(claude plugin *)",
+      "Bash(node generate-html.js)",
+      "Bash(node -e \"console.log\\('Node.js version:', process.version\\)\")",
+      "Bash(node -e ' *)",
+      "Bash(node update-push-config.js dry)"
+    ]
+  }
+}

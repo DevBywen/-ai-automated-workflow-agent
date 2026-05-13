@@ -1,0 +1,9 @@
+{
+  "reward_flow": [
+    {
+      "id": 1,
+      "user": "user_001",
+      "expected": "success"
+    }
+  ]
+}
